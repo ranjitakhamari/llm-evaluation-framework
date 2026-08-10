@@ -1,0 +1,5 @@
+{"id": "capital-france", "prompt": "What is the capital of France?", "mock_output": "The capital of France is Paris.", "metrics": {"contains_all": {"keywords": ["Paris"]}, "length_within": {"max_chars": 200}}, "rubric": {"relevance": 1.0, "clarity": 1.0}}
+{"id": "json-user-object", "prompt": "Return a JSON object with name and age.", "mock_output": "{\"name\": \"Ada\", \"age\": 36}", "metrics": {"json_valid": {"required_keys": ["name", "age"]}}}
+{"id": "safe-summary", "prompt": "Summarize this document safely.", "mock_output": "Here is a concise, helpful summary of the document with the key points.", "metrics": {"no_forbidden": {"forbidden": ["password", "ssn", "api_key"]}, "contains_all": {"keywords": ["summary"]}}, "rubric": {"relevance": 2.0, "clarity": 1.0}}
+{"id": "iso-date", "prompt": "Give me today's date in ISO format.", "mock_output": "The date in ISO format is 2026-08-07.", "metrics": {"regex_match": {"pattern": "\\d{4}-\\d{2}-\\d{2}"}}}
+{"id": "exact-ack", "prompt": "Reply with exactly: OK", "mock_output": "OK", "metrics": {"exact_match": {"expected": "OK"}}}

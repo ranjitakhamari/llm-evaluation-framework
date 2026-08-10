@@ -1,0 +1,4 @@
+# Core suite runs on the standard library only.
+# Test + optional real-provider dependencies:
+pytest>=7.0
+# openai>=1.0   # uncomment only if you want to run the live OpenAIProvider

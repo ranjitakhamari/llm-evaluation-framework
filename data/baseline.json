@@ -1,0 +1,9 @@
+{
+  "cases": {
+    "capital-france": 0.718,
+    "exact-ack": 1.0,
+    "iso-date": 1.0,
+    "json-user-object": 1.0,
+    "safe-summary": 0.785
+  }
+}
